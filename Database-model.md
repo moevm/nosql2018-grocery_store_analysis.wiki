@@ -10,29 +10,24 @@
 	},
 	"name": "Shop",
 	"text": "Классный магазин",
-	"offers": [
-		{
-			"id": 1,
-			"name" "Iphone",
-			"cat": "Телефоны",
-			"price": 99000,
-			"text": "Супер классный телефоны"
-		},
-	],
-	"pages": [
-		{
-			"page_id": 13,
-			"url": "/page?id=13",
-			"name": "Home",
-		}
-	],
+	"offers": [{
+		"id": 1,
+		"name": "Iphone",
+		"cat": "Телефоны",
+		"price": 99000,
+		"text": "Супер классный телефоны"
+	}],
+	"pages": [{
+		"page_id": 13,
+		"url": "/page?id=13",
+		"name": "Home"
+	}],
 	"sessions": {
 		"session_id": "7hkjsahdasd23",
 		"uid": "uShjo1238",
 		"session_start": "27.08.2018 15:35",
 		"session_end": "27.08.2018 16:03",
-		"targets": [
-			{
+		"targets": [{
 				"type": "Измение корзины",
 				"date": "27.08.2018 15:55",
 				"offers": [3, 4, 7]
