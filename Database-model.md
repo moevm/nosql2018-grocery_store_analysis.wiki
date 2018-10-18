@@ -95,5 +95,5 @@
 ## Запрос на добавление новой сессии
 `db.library.update(
   { key: "JKsdqHJ213"},
-  { $push: { "sessions": { _SESSION-INFO_ } }}
+  { $push: { "sessions": {_SESSION-INFO_} }}
 );`
