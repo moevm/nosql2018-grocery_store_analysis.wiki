@@ -89,11 +89,22 @@
 ## Запрос на добавление нового юзера (первый визит на сайт):
 `db.library.insertOne({_id:1,session_start:"01.09.2018 15:35",session_end:"01.09.2018 16:12",uid:"u12345",targets:[...]})`
 
+```
+INSERT INTO users (uid, shop_key) VALUES('u728913DHSas', 'Keh91y9ASDH');
+INSERT INTO sessions (session_id, uid, start, stop) VALUES(2137, 'u728913DHSas', '01.09.2018 15:35', '01.09.2018 16:12');
+```
+
 ## Запрос на количества клиентов в конкретный день:
 `db.library.find({session_start: {$gte: ISODate("2018-04-29T00:00:00.000Z"),$lt: ISODate("2018-05-01T00:00:00.000Z")}).count()`
+```
+SELECT COUNT(*) FROM sessions WHERE user_id IN (
+    SELECT uid FROM users WHERE shop_key = 'JEO1o3kls21';
+) AND start BETWEEN 2018-04-29 AND 2018-05-01 
+```
 
 ## Запрос на добавление новой сессии
 `db.library.update(
   { key: "JKsdqHJ213"},
   { $push: { "sessions": {_SESSION-INFO_} }}
 );`
+`INSERT INTO sessions (session_id, uid, start, stop) VALUES(2137, 'u728913DHSas', '01.09.2018 15:35', '01.09.2018 16:12');`
