@@ -2,7 +2,7 @@
 ![](https://i.imgur.com/fSqfru6.jpg)
 
 ## Главная страница
-![](https://pp.userapi.com/c845521/v845521330/134199/OTCU9Xk_2wE.jpg)
+![](https://i.imgur.com/kM1v1lP.jpg)
 
 ## Отчеты
 ![](https://pp.userapi.com/c845523/v845523119/fe14a/jn3l8-nb0-w.jpg)
