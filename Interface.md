@@ -1,8 +1,8 @@
 ## Форма входа
-![](https://pp.userapi.com/c845523/v845523060/fbfb0/KiqQUTTjBnw.jpg)
+![](https://i.imgur.com/fSqfru6.jpg)
 
 ## Главная страница
-![](https://pp.userapi.com/c845523/v845523119/fe141/d27yAVjYXxM.jpg)
+![](https://pp.userapi.com/c845521/v845521330/134199/OTCU9Xk_2wE.jpg)
 
 ## Отчеты
 ![](https://pp.userapi.com/c845523/v845523119/fe14a/jn3l8-nb0-w.jpg)
