@@ -5,7 +5,7 @@
 ![](https://i.imgur.com/kM1v1lP.jpg)
 
 ## Отчеты
-![](https://pp.userapi.com/c845523/v845523119/fe14a/jn3l8-nb0-w.jpg)
+![](https://i.imgur.com/PgZh72G.png)
 
 ## Пользователи
 ![](https://pp.userapi.com/c845523/v845523119/fe1a0/rV-uxHvDYvI.jpg)
