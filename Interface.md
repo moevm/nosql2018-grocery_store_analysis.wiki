@@ -8,7 +8,7 @@
 ![](https://i.imgur.com/PgZh72G.png)
 
 ## Пользователи
-![](https://i.imgur.com/CXJd6lO.png)
+![](https://i.imgur.com/CGJLht7.png)
 
 ## Заказы 
 ![](https://i.imgur.com/oWQFDfd.png)
