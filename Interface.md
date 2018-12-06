@@ -1,5 +1,5 @@
 ## Форма входа
-![](https://i.imgur.com/fSqfru6.jpg)
+![](https://i.imgur.com/1fAFVvM.png)
 
 ## Главная страница
 ![](https://i.imgur.com/kM1v1lP.jpg)
@@ -8,10 +8,10 @@
 ![](https://i.imgur.com/PgZh72G.png)
 
 ## Пользователи
-![](https://pp.userapi.com/c845523/v845523119/fe1a0/rV-uxHvDYvI.jpg)
+![](https://i.imgur.com/CXJd6lO.png)
 
 ## Заказы 
-![](https://pp.userapi.com/c845523/v845523060/fbfa7/WkPHzcNgrHI.jpg)
+![](https://i.imgur.com/oWQFDfd.png)
 
 ## Отзывы
-![](https://pp.userapi.com/c845523/v845523060/fbf1b/RRLZrP_0tp4.jpg)
+![](https://i.imgur.com/euMdiVT.png)
